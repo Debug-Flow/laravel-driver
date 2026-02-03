@@ -1,0 +1,36 @@
+{
+    "name": "debugflow/laravel",
+    "description": "Laravel driver for DebugFlow debugging tool",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Anand Pilania",
+            "email": "pilaniaanand@gmail.com"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "illuminate/support": "^9.0|^10.0|^11.0|^12.0",
+        "guzzlehttp/guzzle": "^7.0",
+        "ramsey/uuid": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "DebugFlow\\": "src/"
+        },
+        "files": [
+            "src/Support/helpers.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "DebugFlow\\DebugFlowServiceProvider"
+            ],
+            "aliases": {
+                "DebugFlow": "DebugFlow\\Facades\\DebugFlow"
+            }
+        }
+    }
+}
